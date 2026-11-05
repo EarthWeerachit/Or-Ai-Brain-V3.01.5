@@ -1,0 +1,32 @@
+Or AI Brain V3.01.5 — Function Supervisor Reference Source
+
+Validation performed after integrating the supplied typed-contract model update:
+- python -m compileall -q src tests : PASS
+- pytest -q : 19 passed
+- pip install --no-build-isolation -e . --no-deps : PASS
+- import checks for or_ai_brain, or_ai_brain.function_supervisor, and odpe_v5.supervisor_backup : PASS
+
+Coverage includes:
+- Prompt Generator authorization and execution
+- Image Generator ordinary approval
+- Video Generator privileged review
+- unknown tool and tenant-scope denial
+- one-time permit and proposal binding
+- audit tamper detection
+- ODPE backup signature and policy-version validation
+- Wan2.1 frame-count pattern
+- strict typed argument schema, bounds, and unknown-field rejection
+- ToolProposal storage round-trip and digest stability
+- review requests cannot be approved through the ordinary approval path
+- idempotent repeat of the same operation under a new request ID
+- deeply immutable nested proposal arguments
+
+Not verified:
+- merge/integration against the user's full V3.01.2 repository
+- live ComfyUI/Wan2.1 execution and workflow/node/model verification
+- live image backend integration
+- production identity provider and live permission revocation
+- database-backed approval/permit/idempotency stores
+- multi-process audit concurrency, penetration testing, load testing, disaster recovery
+
+Generator backend callbacks must be wired to the existing Safe Video Pipeline and a trusted Image Safe Pipeline. Never point Supervisor adapters directly to an unrestricted ComfyUI or image API endpoint.
