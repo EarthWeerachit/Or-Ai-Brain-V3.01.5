@@ -1,0 +1,21 @@
+{
+  "document_id": "BC-ANTHROPIC-MULTI-TOOLS-001",
+  "version": "1.0.0",
+  "policy": {"default": "DENY", "require_explicit_enablement": true, "human_approval_for": ["deploy", "external_action", "computer", "mcp", "delete", "payments"]},
+  "model_registry": {"models": [{"id":"claude-opus-4-6","enabled":true,"allowed_tools":[]},{"id":"claude-sonnet-4-6","enabled":true,"allowed_tools":[]}], "unknown_model_policy": "REJECT", "claude_6": {"state": "UNCONFIRMED", "enabled": false, "model_ids": [], "allowed_tools": [], "release_gate": "BLOCKED"}},
+  "tools": [
+    {"name":"web_search","type":"web_search_20260318","class":"server","status":"ga","enabled":false},
+    {"name":"web_fetch","type":"web_fetch_20260318","class":"server","status":"ga","enabled":false},
+    {"name":"code_execution","type":"code_execution_20260521","class":"server","status":"ga","enabled":false},
+    {"name":"advisor","type":"advisor_20260301","class":"server","status":"beta","enabled":false},
+    {"name":"tool_search_regex","type":"tool_search_tool_regex_20251119","class":"server","status":"ga","enabled":false},
+    {"name":"tool_search_bm25","type":"tool_search_tool_bm25_20251119","class":"server","status":"ga","enabled":false},
+    {"name":"mcp_toolset","type":"mcp_toolset","class":"connector","status":"beta","enabled":false},
+    {"name":"memory","type":"memory_20250818","class":"client","status":"ga","enabled":false},
+    {"name":"bash","type":"bash_20250124","class":"client","status":"ga","enabled":false},
+    {"name":"text_editor","type":"text_editor_20250728","class":"client","status":"ga","enabled":false},
+    {"name":"computer","type":"computer_20251124","class":"client","status":"beta","enabled":false}
+  ],
+  "claude_code_runtime": {"separate_namespace": true, "enabled": false},
+  "secrets": {"api_key_env": "ANTHROPIC_API_KEY", "store_in_source": false}
+}
