@@ -85,3 +85,16 @@ The package does not automatically load `.env`; the environment must be supplied
 ## Validation status
 
 See `TEST_REPORT.txt`. Unit tests and local package installation are validated in this isolated reference package only. This does not prove integration with the actual V3.01.2 repository or live external Generator backends.
+
+## Minimal Android debug app
+
+The repository also contains a minimal Android/Gradle shell in `android/`. It builds an independently signed debug APK with package name `com.orai.brain`.
+
+```bash
+cd android
+./gradlew assembleDebug
+```
+
+The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
+
+The GitHub Actions workflow `.github/workflows/android-apk.yml` can build the APK and publish it as the `Builder.APK_output` artifact.
